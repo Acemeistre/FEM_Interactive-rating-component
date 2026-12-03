@@ -1,0 +1,28 @@
+*{
+    box-sizing: border-box;
+}
+
+:root {
+    /*colors*/
+    --color-grey-950: #131518;
+    --color-grey-900: #262E38;
+    --color-grey: #969FAD;
+    --color-orange: #FC7614;
+    --color-linear: linear-gradient(#232A34, #181E27);
+
+    /*spacing*/
+    --spacing-100: .5rem;
+    --spacing-200: 1rem;
+    --spacing-300: 1.5rem;
+    --spacing-400: 2rem;
+    --spacing-500: 2.5rem;
+    --spacing-1300: 6.5rem;
+    --spacing-1700: 8.5rem;
+
+    /*font-sizes*/
+    --font-oversize: 1.75rem;
+    --font-large: 1.5rem;
+    --font-standard: 1rem;
+    --font-small: .875rem;
+}
+
