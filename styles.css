@@ -49,6 +49,17 @@ body {
     border-radius: 50%
 }
 
+.card-header {
+    color: white;
+    font-size: var(--font-large);
+}
+
+.card-text {
+    color: var(--color-grey);
+    font-size: var(--font-small);
+    line-height: var(--spacing-300);
+}
+
 .thank-you-container {
     display: none;
 }
