@@ -129,3 +129,22 @@ label {
 .rating-container.hidden {
     display: none;
 }
+
+.thank-you-container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background: var(--color-linear);
+    padding: var(--spacing-300);
+    border-radius: var(--spacing-200);
+}
+
+.final-score {
+    background: var(--color-grey-900);
+    border-radius: var(--spacing-300);
+    color: var(--color-orange);
+    padding: .75rem;
+    font-size: var(--font-small);
+    text-box: trim-both cap alphabetic;
+}
