@@ -117,17 +117,10 @@ label {
     letter-spacing: .15rem;
 }
 
-.submit-btn:hover {
+.submit-btn:hover,
+.submit-bit:focus-visible {
     cursor: pointer;
     background-color: white;
-}
-
-.thank-you-container {
-    display: none;
-}
-
-.rating-container.hidden {
-    display: none;
 }
 
 .thank-you-container {
@@ -136,7 +129,7 @@ label {
     justify-content: center;
     align-items: center;
     background: var(--color-linear);
-    padding: var(--spacing-300);
+    padding: var(--spacing-400) var(--spacing-300);
     border-radius: var(--spacing-200);
 }
 
@@ -159,4 +152,8 @@ label {
     color: var(--color-grey);
     font-size: var(--font-small);
     margin: var(--spacing-200) 0 0;
+}
+
+.hidden {
+    display: none;
 }
