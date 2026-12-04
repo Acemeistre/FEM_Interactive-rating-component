@@ -34,9 +34,20 @@ body {
     justify-content: center;
     align-items: center;
     min-height: 100vh;
+    padding: var(--spacing-100);
 }
 
+.rating-container {
+    background: var(--color-linear);
+    padding: var(--spacing-300);
+    border-radius: var(--spacing-200);
+}
 
+.card-icon {
+    background: var(--color-grey-900);
+    padding: var(--spacing-200);
+    border-radius: 50%
+}
 
 .thank-you-container {
     display: none;
