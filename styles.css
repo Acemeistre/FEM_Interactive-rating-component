@@ -46,7 +46,7 @@ body {
 .card-icon {
     background: var(--color-grey-900);
     padding: var(--spacing-200);
-    border-radius: 50%
+    border-radius: 50%;
 }
 
 .card-header {
@@ -66,6 +66,15 @@ body {
     pointer-events: none;
 }
 
+.score:focus-visible + label {
+    outline: 2px solid white; 
+}
+
+.score:checked + label {
+    background-color: var(--color-orange);
+    color: black;
+}
+
 .ratings-group {
     display: flex;
     justify-content: space-between;
@@ -75,6 +84,11 @@ body {
     display: flex;
     flex-direction: row;
     justify-content: center;
+}
+
+.ratings-group label:hover {
+    background-color: white;
+    color: black;
 }
 
 label {
@@ -87,8 +101,31 @@ label {
     align-items: center;
     cursor: pointer;
     font-size: var(--font-small);
+    font-weight: 700;
 }
 
-.thank-you-container {
+.submit-btn {
+    font-family: inherit;
+    width: 100%;
+    margin: var(--spacing-300) 0 0;
+    padding: var(--spacing-200);
+    border: none;
+    border-radius: var(--spacing-300);
+    background-color: var(--color-orange);
+    text-transform: uppercase;
+    font-weight: 800;
+    letter-spacing: .15rem;
+}
+
+.submit-btn:hover {
+    cursor: pointer;
+    background-color: white;
+}
+
+.thank-you-container.hidden {
+    display: none;
+}
+
+.rating-container.hidden {
     display: none;
 }
