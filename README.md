@@ -1,107 +1,97 @@
-# Frontend Mentor - Interactive rating component
+# Frontend Mentor - Interactive rating component solution
 
-![Design preview for the Interactive rating component coding challenge](./preview.jpg)
+This is a solution to the [Interactive rating component challenge on Frontend Mentor](https://www.frontendmentor.io/challenges/interactive-rating-component-koxpeBUmI). Frontend Mentor challenges help you improve your coding skills by building realistic projects. 
 
-## Welcome! 👋
+## Table of contents
 
-Thanks for checking out this front-end coding challenge.
+- [Overview](#overview)
+  - [The challenge](#the-challenge)
+  - [Screenshots](#screenshots)
+  - [Links](#links)
+- [My process](#my-process)
+  - [Built with](#built-with)
+  - [What I learned](#what-i-learned)
+    - [Achievements](#achievements)
+    - [Challenges](#challenges)
+    - [Continued development](#continued-development)
+  - [AI Collaboration](#ai-collaboration)
 
-[Frontend Mentor](https://www.frontendmentor.io) challenges help you improve your coding skills by building realistic projects.
+## Overview
 
-**To do this challenge, you need a basic understanding of HTML, CSS and JavaScript.**
+### The challenge
 
-## The challenge
+Users should be able to:
 
-Your challenge is to build out this interactive rating component and get it looking as close to the design as possible.
+- View the optimal layout for the interface depending on their device's screen size
+- See hover and focus states for all interactive elements on the page
+- Receive an error message when the form is submitted if:
+  - Any input field is empty
+  - The email address is not formatted correctly
 
-You can use any tools you like to help you complete the challenge. So if you've got something you'd like to practice, feel free to give it a go.
+### Screenshots
 
-Your users should be able to:
+#### Mobile default
+![Screenshot](./images/mobile-default.jpg)
+#### Mobile thank you
+![Screenshot](./images/mobile-thank-you.jpg)
+#### Tablet default
+![Screenshot](./images/tablet-default.jpg)
+#### Tablet thank you
+![Screenshot](./images/tablet-thank-you.jpg)
 
-- View the optimal layout for the app depending on their device's screen size
-- See hover states for all interactive elements on the page
-- Select and submit a number rating
-- See the "Thank you" card state after submitting a rating
+*Desktop has been left out due to the exact same layout design as the tablet display.
 
-### Want some support on the challenge? 
+### Links
 
-[Join our community](https://www.frontendmentor.io/community) and ask questions in the **#help** channel.
+- Solution URL: [GitHub repo](https://github.com/Acemeistre/FEM_Interactive-rating-component/)
+- Live Site URL: [Live site](https://acemeistre.github.io/FEM_Interactive-rating-component/)
 
-## Where to find everything
+## My process
 
-Your task is to build out the project to the designs inside the `/design` folder. You will find both a mobile and a desktop version of the design. 
+### Built with
 
-The designs are in JPG static format. Using JPGs will mean that you'll need to use your best judgment for styles such as `font-size`, `padding` and `margin`. 
+- Semantic HTML5 markup
+- CSS custom properties
+- Flexbox
+- Grid
+- JavaScript
 
-If you would like the Figma design file to gain experience using professional tools and build more accurate projects faster, you can [subscribe as a PRO member](https://www.frontendmentor.io/pro).
+### What I learned
 
-You will find all the required assets in the `/images` folder. The assets are already optimized.
+#### Achievements
+- Built my first interactive multi-state component by keeping both the rating card and thank-you card in the semantic HTML and toggling a .hidden utility class via JavaScript upon valid form submission.
+- Paired a shared name="rating" radio input group with visible <label> elements, visually hiding the native radio dots `position: absolute; opacity: 0; pointer-events: none;` while preserving full keyboard navigation (Tab and arrow keys) and `:focus-visible` states.
+- Discovered and applied `text-box: trim-both cap alphabetic;` to optically center the font inside the thank-you pill badge.
 
-There is also a `style-guide.md` file containing the information you'll need, such as color palette and fonts.
+#### Challenges
+- Getting the exact HTML order right—placing <input type="radio"> immediately before <label> so CSS sibling selectors (:checked + label and :focus-visible + label) work cleanly, and ensuring <button type="submit"> lived inside <form>.
+- Initially ran into an issue where both cards appeared simultaneously because a later `display: flex` rule on `.thank-you-container` overrode `display: none`. Resolved this by placing `.hidden` cleanly in the cascade order.
+- Font `"Overpass"` naturally sits slightly high inside its line box, making text inside circular labels and the pill badge look off-center vertically until adjusting line-height, padding, and text-box trimming.
 
-## Using AI coding assistants
 
-We've included two files to help you if you're using AI coding assistants (like Claude, GitHub Copilot, Cursor, etc.) while working on this challenge:
+#### Continued development
+- While CSS layouts and responsive patterns now feel close to being second nature, JavaScript still feels very difficult, despite starting to see a pattern of:
+  - Select: (Grab the elements needed).
+  - Listen: (Wait for a user action, like .addEventListener).
+  - React: Check a condition (like if / else) and toggle a class (.classList.add / .remove) so CSS handles the visual change. 
 
-- `AGENTS.md` - Contains detailed instructions for AI assistants on how to help you with this challenge. It's tailored to this challenge's difficulty level, so the AI will provide guidance appropriate to your learning stage—offering more support for beginner challenges and encouraging more independence on advanced ones.
-- `CLAUDE.md` - A pointer file that directs Claude-based tools to the AGENTS.md instructions.
+- In upcoming projects, I want to keep practicing the core DOM interaction loop—selecting elements, listening for events, and toggling state classes—until it becomes just as automatic as writing CSS.
 
-**How to use them:** You don't need to do anything! These files are automatically detected by most AI coding tools. The AI will read them and adjust its behavior to be a better learning partner—guiding you toward solutions rather than just giving you the answers.
+- Return to freecodecamp.org to keep practicing JavaScript as it's now easily the thing I'm least confident in.
 
-**Note:** These files are designed to help you *learn*, not to do the work for you. The AI is instructed to ask questions, give hints, and explain concepts rather than writing complete solutions.
+### Useful resources
+- [W3Schools](https://www.w3schools.com/html/default.asp) - Quick syntax reference for Font Awesome icon integration and CSS pseudo-classes like :focus-visible.
+- [CSS-Tricks](https://css-tricks.com/snippets/css/a-guide-to-flexbox/) - Helpful visual guides for aligning responsive layouts with Flexbox and CSS Grid.
+- [MDN Web Docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide) - Go-to reference for semantic HTML form elements, aria-live accessibility attributes, and JavaScript regex validation.
 
-## Building your project
 
-Feel free to use any workflow that you feel comfortable with. Below is a suggested process, but do not feel like you need to follow these steps:
+### AI Collaboration
 
-1. Initialize your project as a public repository on [GitHub](https://github.com/). Creating a repo will make it easier to share your code with the community if you need help. If you're not sure how to do this, [have a read-through of this Try Git resource](https://try.github.io/).
-2. Configure your repository to publish your code to a web address. This will also be useful if you need some help during a challenge as you can share the URL for your project with your repo URL. There are a number of ways to do this, and we provide some recommendations below.
-3. Look through the designs to start planning out how you'll tackle the project. This step is crucial to help you think ahead for CSS classes to create reusable styles.
-4. Before adding any styles, structure your content with HTML. Writing your HTML first can help focus your attention on creating well-structured content.
-5. Write out the base styles for your project, including general content styles, such as `font-family` and `font-size`.
-6. Start adding styles to the top of the page and work down. Only move on to the next section once you're happy you've completed the area you're working on.
+- Tools used - Google AI.
+- Used for - debugging and brainstorming solutions.
 
-## Deploying your project
+## Author
 
-As mentioned above, there are many ways to host your project for free. Our recommended hosts are:
-
-- [GitHub Pages](https://pages.github.com/)
-- [Vercel](https://vercel.com/)
-- [Netlify](https://www.netlify.com/)
-
-You can host your site using one of these solutions or any of our other trusted providers. [Read more about our recommended and trusted hosts](https://www.frontendmentor.io/guides/hosting-your-solution).
-
-## Create a custom `README.md`
-
-We strongly recommend overwriting this `README.md` with a custom one. We've provided a template inside the [`README-template.md`](./README-template.md) file in this starter code.
-
-The template provides a guide for what to add. A custom `README` will help you explain your project and reflect on your learnings. Please feel free to edit our template as much as you like.
-
-Once you've added your information to the template, delete this file and rename the `README-template.md` file to `README.md`. That will make it show up as your repository's README file.
-
-## Submitting your solution
-
-Submit your solution on the platform for the rest of the community to see. Follow our ["Complete guide to submitting solutions"](https://www.frontendmentor.io/guides/how-to-submit-solutions) for tips on how to do this.
-
-Remember, if you're looking for feedback on your solution, be sure to ask questions when submitting it. The more specific and detailed you are with your questions, the higher the chance you'll get valuable feedback from the community.
-
-## Sharing your solution
-
-There are multiple places you can share your solution:
-
-1. Share your solution page in the **#finished-projects** channel of the [community](https://www.frontendmentor.io/community). 
-2. Share on [X (formerly Twitter)](https://x.com/frontendmentor) and mention **@frontendmentor**, including the repo and live URLs in your post. We'd love to take a look at what you've built and help share it around.
-3. Share your solution on [LinkedIn](https://www.linkedin.com/company/frontend-mentor/).
-4. Blog about your experience building your project. Writing about your workflow, technical choices, and talking through your code is a brilliant way to reinforce what you've learned. Great platforms to write on are [dev.to](https://dev.to/), [Hashnode](https://hashnode.com/), and [CodeNewbie](https://community.codenewbie.org/).
-
-We provide templates to help you share your solution once you've submitted it on the platform. Please do edit them and include specific questions when you're looking for feedback. 
-
-The more specific you are with your questions the more likely it is that another member of the community will give you feedback.
-
-## Got feedback for us?
-
-We love receiving feedback! We're always looking to improve our challenges and our platform. So if you have anything you'd like to mention, please email hi[at]frontendmentor[dot]io.
-
-This challenge is completely free. Please share it with anyone who will find it useful for practice.
-
-**Have fun building!** 🚀
+- Website - [Glenn Niblett](https://acemeistre.github.io/Glenn-Portfolio/)
+- Frontend Mentor - [@Acemeistre](https://www.frontendmentor.io/profile/Acemeistre)
+- Twitter - [@Acemeistre](https://x.com/Acemeistre)
