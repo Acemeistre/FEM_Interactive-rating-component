@@ -4,6 +4,8 @@
 
 :root {
     /*colors*/
+    --color-white: #ffffff;
+    --color-black: #000000;
     --color-grey-950: #131518;
     --color-grey-900: #262E38;
     --color-grey: #969FAD;
@@ -52,7 +54,7 @@ body {
 }
 
 .card-header {
-    color: white;
+    color: var(--color-white);
     font-size: var(--font-large);
 }
 
@@ -69,17 +71,20 @@ body {
 }
 
 .score:focus-visible+label {
-    outline: 2px solid white;
+    outline: 2px solid var(--color-white);
 }
 
 .score:checked+label {
     background-color: var(--color-orange);
-    color: black;
+    color: var(--color-black);
 }
 
 .ratings-group {
     display: flex;
     justify-content: space-between;
+    border: none;
+    padding: 0;
+    margin: 0;
 }
 
 .ratings-group label {
@@ -89,11 +94,11 @@ body {
 }
 
 .ratings-group label:hover {
-    background-color: white;
-    color: black;
+    background-color: var(--color-white);
+    color: var(--color-black);
 }
 
-label {
+.ratings-group label {
     padding: var(--spacing-200);
     border-radius: 50%;
     width: var(--spacing-500);
@@ -104,6 +109,25 @@ label {
     cursor: pointer;
     font-size: var(--font-small);
     font-weight: 700;
+}
+
+.sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
+}
+
+.error-msg {
+    color: var(--color-orange);
+    font-size: var(--font-small);
+    text-align: center;
+    margin: var(--spacing-200) 0 0;
 }
 
 .submit-btn {
@@ -122,7 +146,7 @@ label {
 .submit-btn:hover,
 .submit-btn:focus-visible {
     cursor: pointer;
-    background-color: white;
+    background-color: var(--color-white);
 }
 
 .thank-you-container {
@@ -148,7 +172,7 @@ label {
 
 .thanks-header {
     margin: var(--spacing-100);
-    color: white;
+    color: var(--color-white);
 }
 
 .thanks-text {
