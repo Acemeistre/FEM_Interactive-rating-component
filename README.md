@@ -16,7 +16,7 @@ This is a solution to the [Interactive rating component challenge on Frontend Me
     - [Continued development](#continued-development)
   - [Useful resources](#useful-resources)  
   - [AI Collaboration](#ai-collaboration)
-    - [Author](#author)
+- [Author](#author)
 
 ## Overview
 
