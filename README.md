@@ -21,12 +21,9 @@ This is a solution to the [Interactive rating component challenge on Frontend Me
 ### The challenge
 
 Users should be able to:
-
-- View the optimal layout for the interface depending on their device's screen size
+- Select and submit a number rating
+- See the "Thank you" card state after submitting a rating
 - See hover and focus states for all interactive elements on the page
-- Receive an error message when the form is submitted if:
-  - Any input field is empty
-  - The email address is not formatted correctly
 
 ### Screenshots
 
@@ -60,11 +57,11 @@ Users should be able to:
 
 #### Achievements
 - Built my first interactive multi-state component by keeping both the rating card and thank-you card in the semantic HTML and toggling a .hidden utility class via JavaScript upon valid form submission.
-- Paired a shared name="rating" radio input group with visible <label> elements, visually hiding the native radio dots `position: absolute; opacity: 0; pointer-events: none;` while preserving full keyboard navigation (Tab and arrow keys) and `:focus-visible` states.
+- Paired a shared name="rating" radio input group with visible `<label>` elements, visually hiding the native radio dots `position: absolute; opacity: 0; pointer-events: none;` while preserving full keyboard navigation (Tab and arrow keys) and `:focus-visible` states.
 - Discovered and applied `text-box: trim-both cap alphabetic;` to optically center the font inside the thank-you pill badge.
 
 #### Challenges
-- Getting the exact HTML order right—placing <input type="radio"> immediately before <label> so CSS sibling selectors (:checked + label and :focus-visible + label) work cleanly, and ensuring <button type="submit"> lived inside <form>.
+- Getting the exact HTML order right—placing `<input type="radio">` immediately before `<label>` so CSS sibling selectors (:checked + label and :focus-visible + label) work cleanly, and ensuring `<button type="submit">` lived inside `<form>`.
 - Initially ran into an issue where both cards appeared simultaneously because a later `display: flex` rule on `.thank-you-container` overrode `display: none`. Resolved this by placing `.hidden` cleanly in the cascade order.
 - Font `"Overpass"` naturally sits slightly high inside its line box, making text inside circular labels and the pill badge look off-center vertically until adjusting line-height, padding, and text-box trimming.
 
@@ -80,9 +77,9 @@ Users should be able to:
 - Return to freecodecamp.org to keep practicing JavaScript as it's now easily the thing I'm least confident in.
 
 ### Useful resources
-- [W3Schools](https://www.w3schools.com/html/default.asp) - Quick syntax reference for Font Awesome icon integration and CSS pseudo-classes like :focus-visible.
+- [W3Schools](https://www.w3schools.com/html/default.asp) - Quick syntax reference for icon integration and CSS pseudo-classes like :focus-visible.
 - [CSS-Tricks](https://css-tricks.com/snippets/css/a-guide-to-flexbox/) - Helpful visual guides for aligning responsive layouts with Flexbox and CSS Grid.
-- [MDN Web Docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide) - Go-to reference for semantic HTML form elements, aria-live accessibility attributes, and JavaScript regex validation.
+- [MDN Web Docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide) - Go-to reference for semantic HTML form elements, accessibility attributes, and JavaScript validation.
 
 
 ### AI Collaboration
